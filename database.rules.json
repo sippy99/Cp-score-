@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "liveMatches": {
+      "$matchId": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      }
+    }
+  }
+}
